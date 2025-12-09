@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QCM Algèbre 1 - Kaddouri Oussama</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-graduation-cap me-2"></i>QCM Algèbre
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            <i class="fas fa-home me-1"></i>QCM
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-user me-1"></i>À Propos
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="accompaniment.html">
+                            <i class="fas fa-chalkboard-teacher me-1"></i>Accompagnement
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <div class="hero-content">
+                <h1 class="display-4 fw-bold mb-3 fade-in">QCM Algèbre 1</h1>
+                <p class="lead mb-4 fade-in-delay">Testez vos connaissances en algèbre linéaire</p>
+                <div class="author-badge fade-in-delay-2">
+                    <i class="fas fa-pen-fancy me-2"></i>
+                    Par <strong>Kaddouri Oussama</strong> - ENSIAS
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Container -->
+    <section class="quiz-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <!-- Quiz Info Card -->
+                    <div id="quizInfo" class="info-card mb-4">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="mb-1"><i class="fas fa-book me-2"></i>Informations</h5>
+                                <p class="mb-0 text-muted" id="quizMeta">Chargement...</p>
+                            </div>
+                            <div class="text-end">
+                                <div class="score-badge">
+                                    <i class="fas fa-star me-1"></i>
+                                    Score: <span id="score">0</span>/<span id="total">0</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question Card -->
+                    <div id="questionCard" class="question-card mb-4">
+                        <div class="question-header mb-4">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h6 class="text-muted mb-0">
+                                    Question <span id="currentQuestion">1</span> sur <span id="totalQuestions">0</span>
+                                </h6>
+                                <div class="progress-indicator">
+                                    <div class="progress-bar-custom" id="progressBar"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h4 class="question-text mb-4" id="questionText">Chargement de la question...</h4>
+
+                        <div class="options-container" id="optionsContainer">
+                            <!-- Options will be inserted here by JavaScript -->
+                        </div>
+
+                        <div id="explanation" class="explanation-box mt-4" style="display: none;">
+                            <h6><i class="fas fa-lightbulb me-2"></i>Explication</h6>
+                            <p id="explanationText"></p>
+                        </div>
+
+                        <div class="quiz-controls mt-4 d-flex justify-content-between">
+                            <button id="prevBtn" class="btn btn-outline-secondary" disabled>
+                                <i class="fas fa-chevron-left me-2"></i>Précédent
+                            </button>
+                            <button id="validateBtn" class="btn btn-primary" disabled>
+                                <i class="fas fa-check me-2"></i>Valider
+                            </button>
+                            <button id="nextBtn" class="btn btn-primary" disabled>
+                                Suivant<i class="fas fa-chevron-right ms-2"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Results Card (hidden initially) -->
+                    <div id="resultsCard" class="results-card" style="display: none;">
+                        <div class="text-center">
+                            <div class="result-icon mb-4">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h2 class="mb-3">Quiz Terminé !</h2>
+                            <div class="final-score mb-4">
+                                <span id="finalScore">0</span>/<span id="finalTotal">0</span>
+                            </div>
+                            <p class="result-message mb-4" id="resultMessage"></p>
+                            <button id="restartBtn" class="btn btn-lg btn-primary">
+                                <i class="fas fa-redo me-2"></i>Recommencer
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">© 2024 <strong>Kaddouri Oussama</strong> - Cours de Soutien MI</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="https://oussama1399.github.io/annonce/" class="footer-link me-3" target="_blank">
+                        <i class="fas fa-globe me-1"></i>Site Web
+                    </a>
+                    <a href="tel:0634350272" class="footer-link me-3">
+                        <i class="fas fa-phone me-1"></i>06 34 35 02 72
+                    </a>
+                    <a href="https://wa.me/212634350272" class="footer-link" target="_blank">
+                        <i class="fab fa-whatsapp me-1"></i>WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="quiz.js"></script>
+</body>
+
+</html>

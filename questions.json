@@ -1,0 +1,779 @@
+{
+    "metadata": {
+        "author": "Kaddouri Oussama",
+        "title": "QCM Algèbre 1",
+        "subject": "Mathématiques - Algèbre",
+        "description": "Questions à choix multiples pour réviser l'algèbre linéaire",
+        "institution": "ENSIAS - Filière MI"
+    },
+    "questions": [
+        {
+            "question": "La négation de la proposition \"∀x ∈ E, P(x)\" est:",
+            "options": [
+                "∃x ∈ E, P(x)",
+                "∀x ∈ E, ¬P(x)",
+                "∃x ∈ E, ¬P(x)",
+                "¬(∀x ∈ E), P(x)"
+            ],
+            "correct_answer": "∃x ∈ E, ¬P(x)",
+            "explanation": "La négation d'une quantification universelle (∀) est une quantification existentielle (∃) avec la négation de la proposition. Donc, nier \"pour tout x dans E, P(x) est vraie\" revient à dire \"il existe au moins un x dans E tel que P(x) est fausse\".",
+            "chapter": 1
+        },
+        {
+            "question": "Soient P et Q deux propositions. La table de vérité de l'implication P ⇒ Q est fausse uniquement lorsque:",
+            "options": [
+                "P est vraie et Q est vraie",
+                "P est fausse et Q est fausse",
+                "P est vraie et Q est fausse",
+                "P est fausse et Q est vraie"
+            ],
+            "correct_answer": "P est vraie et Q est fausse",
+            "explanation": "L'implication P ⇒ Q est définie comme étant équivalente à ¬P ∨ Q. Elle n'est fausse que dans le cas où P est vraie mais Q est fausse. Dans tous les autres cas, l'implication est vraie.",
+            "chapter": 1
+        },
+        {
+            "question": "La contraposée de l'implication \"P ⇒ Q\" est:",
+            "options": [
+                "¬P ⇒ ¬Q",
+                "Q ⇒ P",
+                "¬Q ⇒ ¬P",
+                "¬P ⇒ Q"
+            ],
+            "correct_answer": "¬Q ⇒ ¬P",
+            "explanation": "La contraposée d'une implication P ⇒ Q est l'implication ¬Q ⇒ ¬P. Une implication et sa contraposée sont logiquement équivalentes, ce qui signifie qu'elles ont toujours la même valeur de vérité.",
+            "chapter": 1
+        },
+        {
+            "question": "Dans un raisonnement par l'absurde pour démontrer P ⇒ Q, on:",
+            "options": [
+                "Suppose P et Q vraies et on cherche une contradiction",
+                "Suppose P vraie et Q fausse et on cherche une contradiction",
+                "Suppose P fausse et Q vraie et on cherche une contradiction",
+                "Démontre directement que P est vraie"
+            ],
+            "correct_answer": "Suppose P vraie et Q fausse et on cherche une contradiction",
+            "explanation": "Le raisonnement par l'absurde pour démontrer P ⇒ Q consiste à supposer que P est vraie et Q est fausse (c'est-à-dire supposer que l'implication est fausse), puis à montrer que cette supposition conduit à une contradiction. Cette contradiction prouve que l'hypothèse initiale était fausse, donc P ⇒ Q est vraie.",
+            "chapter": 1
+        },
+        {
+            "question": "Pour démontrer par récurrence que P(n) est vraie pour tout n ≥ n₀, l'étape d'hérédité consiste à:",
+            "options": [
+                "Vérifier que P(n₀) est vraie",
+                "Supposer P(n) vraie pour un n fixé et démontrer P(n+1)",
+                "Démontrer que P(n) est vraie pour n = n₀+1",
+                "Démontrer l'implication P(n) ⇒ P(n-1)"
+            ],
+            "correct_answer": "Supposer P(n) vraie pour un n fixé et démontrer P(n+1)",
+            "explanation": "Dans une démonstration par récurrence, l'étape d'hérédité consiste à supposer que P(n) est vraie pour un entier n ≥ n₀ (hypothèse de récurrence), puis à démontrer que cette hypothèse implique que P(n+1) est également vraie. Cela permet d'étendre la propriété de n₀ à tous les entiers plus grands.",
+            "chapter": 1
+        },
+        {
+            "question": "Soient A et B deux ensembles. Quelle propriété est toujours vraie?",
+            "options": [
+                "A ∪ B = B ∪ A",
+                "A × B = B × A",
+                "A\\B = B\\A",
+                "A ∩ B = A ∪ B"
+            ],
+            "correct_answer": "A ∪ B = B ∪ A",
+            "explanation": "L'union d'ensembles est commutative, ce qui signifie que A ∪ B = B ∪ A pour tous ensembles A et B. En revanche, le produit cartésien n'est pas commutatif (A × B ≠ B × A en général), la différence d'ensembles n'est pas commutative (A\\B ≠ B\\A en général), et l'intersection n'est pas égale à l'union sauf dans des cas particuliers.",
+            "chapter": 1
+        },
+        {
+            "question": "La différence symétrique de deux ensembles A et B est définie par:",
+            "options": [
+                "A ∪ B",
+                "A ∩ B",
+                "(A\\B) ∪ (B\\A)",
+                "E\\(A ∪ B)"
+            ],
+            "correct_answer": "(A\\B) ∪ (B\\A)",
+            "explanation": "La différence symétrique de deux ensembles A et B, notée A Δ B, est l'ensemble des éléments qui appartiennent à l'un des deux ensembles mais pas à leur intersection. Elle est définie comme (A\\B) ∪ (B\\A), c'est-à-dire les éléments de A qui ne sont pas dans B, unis aux éléments de B qui ne sont pas dans A.",
+            "chapter": 1
+        },
+        {
+            "question": "Si A et B sont deux parties d'un ensemble E, alors le complémentaire de A ∪ B dans E est:",
+            "options": [
+                "{A ∩ {B",
+                "{A ∪ {B",
+                "{A\\B",
+                "A ∩ B"
+            ],
+            "correct_answer": "{A ∩ {B",
+            "explanation": "D'après les lois de De Morgan, le complémentaire d'une union est l'intersection des complémentaires. Donc, le complémentaire de A ∪ B dans E est égal à {E(A ∪ B) = {EA ∩ {EB. Cette propriété est fondamentale en théorie des ensembles.",
+            "chapter": 1
+        },
+        {
+            "question": "Une famille (Aᵢ)ᵢ∈I de parties non vides de E forme une partition de E si:",
+            "options": [
+                "⋃ᵢ∈I Aᵢ = E",
+                "∀i,j ∈ I, i≠j ⇒ Aᵢ ∩ Aⱼ = ∅",
+                "⋃ᵢ∈I Aᵢ = E et ∀i,j ∈ I, i≠j ⇒ Aᵢ ∩ Aⱼ = ∅",
+                "∏ᵢ∈I Aᵢ = E"
+            ],
+            "correct_answer": "⋃ᵢ∈I Aᵢ = E et ∀i,j ∈ I, i≠j ⇒ Aᵢ ∩ Aⱼ = ∅",
+            "explanation": "Une partition d'un ensemble E est une famille de parties non vides qui sont deux à deux disjointes (leur intersection est vide lorsqu'elles sont différentes) et dont l'union est égale à E. Cela signifie que chaque élément de E appartient à exactement une partie de la partition.",
+            "chapter": 1
+        },
+        {
+            "question": "La négation de l'assertion \"∃! x ∈ E, P(x)\" est:",
+            "options": [
+                "∃x ∈ E, ¬P(x)",
+                "∀x ∈ E, ¬P(x)",
+                "(∀x ∈ E, ¬P(x)) ou (∃x,y ∈ E, x≠y et P(x) et P(y))",
+                "∃x,y ∈ E, x≠y et ¬P(x) et ¬P(y)"
+            ],
+            "correct_answer": "(∀x ∈ E, ¬P(x)) ou (∃x,y ∈ E, x≠y et P(x) et P(y))",
+            "explanation": "L'assertion \"∃! x ∈ E, P(x)\" signifie \"il existe un unique x dans E tel que P(x)\". Sa négation est donc \"soit il n'existe aucun x dans E tel que P(x) (c'est-à-dire ∀x ∈ E, ¬P(x)), soit il existe au moins deux éléments distincts x et y dans E tels que P(x) et P(y)\".",
+            "chapter": 1
+        },
+        {
+            "question": "Soit f: E → F une application. f est injective si et seulement si:",
+            "options": [
+                "∀y ∈ F, ∃x ∈ E, f(x) = y",
+                "∀x,x' ∈ E, f(x) = f(x') ⇒ x = x'",
+                "f(E) = F",
+                "∀x,x' ∈ E, x ≠ x' ⇒ f(x) ≠ f(x')"
+            ],
+            "correct_answer": "∀x,x' ∈ E, f(x) = f(x') ⇒ x = x'",
+            "explanation": "Une application f est injective si des éléments distincts de l'ensemble de départ ont des images distinctes. Autrement dit, si deux éléments ont la même image, alors ils sont nécessairement égaux. Cette définition est équivalente à dire que ∀x,x' ∈ E, x ≠ x' ⇒ f(x) ≠ f(x'), mais la formulation avec l'implication est plus couramment utilisée.",
+            "chapter": 2
+        },
+        {
+            "question": "Soit f: E → F une application. f est surjective si et seulement si:",
+            "options": [
+                "∀y ∈ F, ∃x ∈ E, f(x) = y",
+                "∀x,x' ∈ E, f(x) = f(x') ⇒ x = x'",
+                "Im(f) = F",
+                "f⁻¹(F) = E"
+            ],
+            "correct_answer": "∀y ∈ F, ∃x ∈ E, f(x) = y",
+            "explanation": "Une application f est surjective si tout élément de l'ensemble d'arrivée F a au moins un antécédent dans E. Autrement dit, pour tout y dans F, il existe au moins un x dans E tel que f(x) = y. Cette définition est équivalente à dire que l'image de f est égale à F (Im(f) = F).",
+            "chapter": 2
+        },
+        {
+            "question": "Si f: E → F et g: F → G sont deux applications injectives, alors:",
+            "options": [
+                "g∘f est injective",
+                "g∘f est surjective",
+                "g∘f est bijective",
+                "f∘g est définie"
+            ],
+            "correct_answer": "g∘f est injective",
+            "explanation": "La composée de deux applications injectives est injective. Pour le démontrer, supposons (g∘f)(x) = (g∘f)(x'). Cela signifie g(f(x)) = g(f(x')). Comme g est injective, on a f(x) = f(x'), et comme f est injective, on obtient x = x'. Donc g∘f est injective.",
+            "chapter": 2
+        },
+        {
+            "question": "Si f: E → F et g: F → G sont deux applications telles que g∘f est surjective, alors:",
+            "options": [
+                "f est surjective",
+                "g est surjective",
+                "f est injective",
+                "g est injective"
+            ],
+            "correct_answer": "g est surjective",
+            "explanation": "Si g∘f est surjective, alors pour tout z dans G, il existe x dans E tel que (g∘f)(x) = z. Cela signifie que g(f(x)) = z. En posant y = f(x), on voit que pour tout z dans G, il existe y dans F (car y = f(x) est dans F) tel que g(y) = z. Donc g est surjective. En revanche, f n'est pas nécessairement surjective.",
+            "chapter": 2
+        },
+        {
+            "question": "Si f: E → F est bijective, alors:",
+            "options": [
+                "f⁻¹∘f = id_F et f∘f⁻¹ = id_E",
+                "f⁻¹∘f = id_E et f∘f⁻¹ = id_F",
+                "f∘f⁻¹ = id_E",
+                "f⁻¹∘f = id_F"
+            ],
+            "correct_answer": "f⁻¹∘f = id_E et f∘f⁻¹ = id_F",
+            "explanation": "Si f est bijective, elle admet une application réciproque f⁻¹. Par définition, la composée f⁻¹∘f doit donner l'identité sur l'ensemble de départ E, et f∘f⁻¹ doit donner l'identité sur l'ensemble d'arrivée F. C'est pourquoi f⁻¹∘f = id_E et f∘f⁻¹ = id_F.",
+            "chapter": 2
+        },
+        {
+            "question": "Soit f: E → F une application et A, B deux parties de E. Alors:",
+            "options": [
+                "f(A ∪ B) = f(A) ∪ f(B)",
+                "f(A ∩ B) = f(A) ∩ f(B)",
+                "f⁻¹(A ∪ B) = f⁻¹(A) ∪ f(B)",
+                "f(A\\B) = f(A)\\f(B)"
+            ],
+            "correct_answer": "f(A ∪ B) = f(A) ∪ f(B)",
+            "explanation": "Pour une application f, l'image directe d'une union est égale à l'union des images : f(A ∪ B) = f(A) ∪ f(B). C'est une propriété fondamentale des applications. En revanche, on n'a pas toujours f(A ∩ B) = f(A) ∩ f(B) ni f(A\\B) = f(A)\\f(B), ces égalités sont vraies seulement sous certaines conditions (comme l'injectivité de f pour l'intersection).",
+            "chapter": 2
+        },
+        {
+            "question": "Soit f: E → F une application et A, B deux parties de F. Alors:",
+            "options": [
+                "f⁻¹(A ∪ B) = f⁻¹(A) ∪ f⁻¹(B)",
+                "f⁻¹(A ∩ B) ⊂ f⁻¹(A) ∩ f⁻¹(B)",
+                "f⁻¹(A\\B) = f⁻¹(A)\\f⁻¹(B)",
+                "Toutes les réponses précédentes sont correctes"
+            ],
+            "correct_answer": "Toutes les réponses précédentes sont correctes",
+            "explanation": "Pour une application f, l'image réciproque préserve les opérations ensemblistes : f⁻¹(A ∪ B) = f⁻¹(A) ∪ f⁻¹(B), f⁻¹(A ∩ B) = f⁻¹(A) ∩ f⁻¹(B), et f⁻¹(A\\B) = f⁻¹(A)\\f⁻¹(B). Ces propriétés sont toujours vraies, contrairement aux propriétés analogues pour l'image directe.",
+            "chapter": 2
+        },
+        {
+            "question": "Une relation binaire R sur un ensemble E est une relation d'équivalence si elle est:",
+            "options": [
+                "Réflexive, symétrique et transitive",
+                "Réflexive, antisymétrique et transitive",
+                "Symétrique et transitive",
+                "Antisymétrique et transitive"
+            ],
+            "correct_answer": "Réflexive, symétrique et transitive",
+            "explanation": "Une relation d'équivalence sur un ensemble E doit vérifier trois propriétés : elle est réflexive (∀x ∈ E, xRx), symétrique (∀x,y ∈ E, si xRy alors yRx), et transitive (∀x,y,z ∈ E, si xRy et yRz alors xRz). Ces propriétés permettent de partitionner l'ensemble E en classes d'équivalence.",
+            "chapter": 2
+        },
+        {
+            "question": "Une relation binaire R sur un ensemble E est une relation d'ordre si elle est:",
+            "options": [
+                "Réflexive, symétrique et transitive",
+                "Réflexive, antisymétrique et transitive",
+                "Symétrique et transitive",
+                "Antisymétrique et transitive"
+            ],
+            "correct_answer": "Réflexive, antisymétrique et transitive",
+            "explanation": "Une relation d'ordre sur un ensemble E doit vérifier trois propriétés : elle est réflexive (∀x ∈ E, xRx), antisymétrique (∀x,y ∈ E, si xRy et yRx alors x = y), et transitive (∀x,y,z ∈ E, si xRy et yRz alors xRz). L'antisymétrie est ce qui distingue principalement une relation d'ordre d'une relation d'équivalence.",
+            "chapter": 2
+        },
+        {
+            "question": "La relation définie sur Z par \"aRb ⇔ a-b est divisible par n\" (où n est un entier naturel) est:",
+            "options": [
+                "Une relation d'ordre",
+                "Une relation d'équivalence",
+                "Ni une relation d'ordre, ni une relation d'équivalence",
+                "Les deux à la fois"
+            ],
+            "correct_answer": "Une relation d'équivalence",
+            "explanation": "Cette relation, appelée congruence modulo n, est une relation d'équivalence car elle est réflexive (a-a = 0 est divisible par n), symétrique (si a-b est divisible par n, alors b-a = -(a-b) est aussi divisible par n), et transitive (si a-b et b-c sont divisibles par n, alors a-c = (a-b) + (b-c) est aussi divisible par n).",
+            "chapter": 2
+        },
+        {
+            "question": "Le raisonnement par contraposée pour démontrer P ⇒ Q consiste à:",
+            "options": [
+                "Démontrer ¬P ⇒ ¬Q",
+                "Démontrer Q ⇒ P",
+                "Démontrer ¬Q ⇒ ¬P",
+                "Démontrer P et ¬Q"
+            ],
+            "correct_answer": "Démontrer ¬Q ⇒ ¬P",
+            "explanation": "Le raisonnement par contraposée repose sur le fait qu'une implication P ⇒ Q est logiquement équivalente à sa contraposée ¬Q ⇒ ¬P. Donc, pour démontrer P ⇒ Q, on peut démontrer à la place ¬Q ⇒ ¬P, ce qui est parfois plus facile.",
+            "chapter": 1
+        },
+        {
+            "question": "Dans la table de vérité de P ⇔ Q, le résultat est vrai lorsque:",
+            "options": [
+                "P et Q sont toutes les deux vraies",
+                "P et Q sont toutes les deux fausses",
+                "P et Q ont la même valeur de vérité",
+                "P est vraie et Q est fausse"
+            ],
+            "correct_answer": "P et Q ont la même valeur de vérité",
+            "explanation": "L'équivalence logique P ⇔ Q est vraie lorsque P et Q ont la même valeur de vérité, c'est-à-dire soit quand elles sont toutes les deux vraies, soit quand elles sont toutes les deux fausses. Elle est fausse lorsque P et Q ont des valeurs de vérité différentes.",
+            "chapter": 1
+        },
+        {
+            "question": "La proposition \"∀x ∈ R, x² ≥ 0\" est:",
+            "options": [
+                "Vraie dans R, fausse dans C",
+                "Vraie dans R et dans C",
+                "Fausses dans R et dans C",
+                "Fausses dans R, vraie dans C"
+            ],
+            "correct_answer": "Vraie dans R, fausse dans C",
+            "explanation": "Dans R, le carré de tout nombre réel est effectivement positif ou nul, donc la proposition est vraie. En revanche, dans C, il existe des nombres complexes dont le carré est négatif, par exemple (2i)² = -4 < 0. Ainsi, la proposition est fausse dans C.",
+            "chapter": 1
+        },
+        {
+            "question": "L'ensemble des parties de E = {1, 2} est:",
+            "options": [
+                "{∅, {1}, {2}}",
+                "{∅, {1}, {2}, {1, 2}}",
+                "{{1}, {2}, {1, 2}}",
+                "{∅, {1, 2}}"
+            ],
+            "correct_answer": "{∅, {1}, {2}, {1, 2}}",
+            "explanation": "L'ensemble des parties d'un ensemble E, noté P(E), est l'ensemble de tous les sous-ensembles de E. Pour E = {1, 2}, les sous-ensembles sont : l'ensemble vide ∅, le singleton {1}, le singleton {2}, et E lui-même {1, 2}. Ainsi, P(E) = {∅, {1}, {2}, {1, 2}}.",
+            "chapter": 1
+        },
+        {
+            "question": "La négation de la proposition \"∀n ∈ N, n² ≥ n\" est:",
+            "options": [
+                "∃n ∈ N, n² < n",
+                "∀n ∈ N, n² < n",
+                "∃n ∈ N, n² ≥ n",
+                "∀n ∈ N, n² ≤ n"
+            ],
+            "correct_answer": "∃n ∈ N, n² < n",
+            "explanation": "La négation d'une proposition universelle (∀) est une proposition existentielle (∃) avec la négation de la propriété. Donc, la négation de \"pour tout n dans N, n² ≥ n\" est \"il existe n dans N tel que n² < n\". En effet, pour n = 0, on a 0² = 0 qui n'est pas strictement inférieur à 0, mais pour n = 1, on a 1² = 1 qui n'est pas strictement inférieur à 1. En fait, cette proposition est vraie pour tout n ∈ N, donc sa négation est fausse.",
+            "chapter": 1
+        },
+        {
+            "question": "Soient P et Q deux propositions. La forme ¬(P ∧ Q) est équivalente à:",
+            "options": [
+                "¬P ∧ ¬Q",
+                "¬P ∨ ¬Q",
+                "P ∨ Q",
+                "P ∧ Q"
+            ],
+            "correct_answer": "¬P ∨ ¬Q",
+            "explanation": "D'après les lois de De Morgan, la négation d'une conjonction est équivalente à la disjonction des négations : ¬(P ∧ Q) ⇔ ¬P ∨ ¬Q. Cette loi logique est fondamentale et permet de transformer des expressions logiques complexes.",
+            "chapter": 1
+        },
+        {
+            "question": "La proposition (P ⇒ Q) ∧ (Q ⇒ P) est équivalente à:",
+            "options": [
+                "P ∨ Q",
+                "P ∧ Q",
+                "P ⇔ Q",
+                "¬P ∨ ¬Q"
+            ],
+            "correct_answer": "P ⇔ Q",
+            "explanation": "Par définition, l'équivalence logique P ⇔ Q est définie comme (P ⇒ Q) ∧ (Q ⇒ P). Cela signifie que P et Q ont la même valeur de vérité : soit elles sont toutes les deux vraies, soit elles sont toutes les deux fausses.",
+            "chapter": 1
+        },
+        {
+            "question": "Si A ⊂ B et B ⊂ C, alors:",
+            "options": [
+                "A = C",
+                "A ⊂ C",
+                "C ⊂ A",
+                "A ∩ C = ∅"
+            ],
+            "correct_answer": "A ⊂ C",
+            "explanation": "La relation d'inclusion est transitive. Si A est inclus dans B et B est inclus dans C, alors A est inclus dans C. Cela signifie que tout élément de A est aussi un élément de C. On ne peut pas conclure que A = C car il pourrait y avoir des éléments dans C qui ne sont ni dans A ni dans B.",
+            "chapter": 1
+        },
+        {
+            "question": "Si A et B sont deux ensembles disjoints, alors:",
+            "options": [
+                "A ∪ B = ∅",
+                "A ∩ B = ∅",
+                "A ⊂ B",
+                "B ⊂ A"
+            ],
+            "correct_answer": "A ∩ B = ∅",
+            "explanation": "Deux ensembles A et B sont disjoints si et seulement si leur intersection est vide, c'est-à-dire A ∩ B = ∅. Cela signifie qu'ils n'ont aucun élément en commun. Leur union n'est pas vide sauf si les deux ensembles sont vides, et il n'y a aucune relation d'inclusion nécessaire entre eux.",
+            "chapter": 1
+        },
+        {
+            "question": "L'image directe de A par une application f est:",
+            "options": [
+                "f⁻¹(A) = {x ∈ E/f(x) ∈ A}",
+                "f(A) = {f(x)/x ∈ A}",
+                "f⁻¹(A) = {y ∈ F/∃x ∈ A, f(x) = y}",
+                "f(A) = {x ∈ E/f(x) ∈ A}"
+            ],
+            "correct_answer": "f(A) = {f(x)/x ∈ A}",
+            "explanation": "L'image directe d'une partie A de l'ensemble de départ E par une application f est l'ensemble des images des éléments de A. Elle est notée f(A) et définie par f(A) = {f(x) | x ∈ A}. Cette définition est fondamentale dans l'étude des applications.",
+            "chapter": 2
+        },
+        {
+            "question": "L'image réciproque de B par une application f est:",
+            "options": [
+                "f⁻¹(B) = {f(x)/x ∈ E}",
+                "f⁻¹(B) = {x ∈ E/f(x) ∈ B}",
+                "f(B) = {y ∈ F/∃x ∈ E, f(x) = y}",
+                "f(B) = {x ∈ E/f(x) ∈ B}"
+            ],
+            "correct_answer": "f⁻¹(B) = {x ∈ E/f(x) ∈ B}",
+            "explanation": "L'image réciproque d'une partie B de l'ensemble d'arrivée F par une application f est l'ensemble des éléments de E dont l'image par f appartient à B. Elle est notée f⁻¹(B) et définie par f⁻¹(B) = {x ∈ E | f(x) ∈ B}. Cette définition est fondamentale dans l'étude des applications.",
+            "chapter": 2
+        },
+        {
+            "question": "Si f: E → F et g: F → G sont deux applications bijectives, alors (g∘f)⁻¹ est égal à:",
+            "options": [
+                "g⁻¹∘f⁻¹",
+                "f⁻¹∘g⁻¹",
+                "f∘g",
+                "g∘f"
+            ],
+            "correct_answer": "f⁻¹∘g⁻¹",
+            "explanation": "Pour deux applications bijectives f et g, la bijection réciproque de leur composée est donnée par (g∘f)⁻¹ = f⁻¹∘g⁻¹. Cela peut être vérifié en composant : (g∘f)∘(f⁻¹∘g⁻¹) = g∘(f∘f⁻¹)∘g⁻¹ = g∘id_F∘g⁻¹ = g∘g⁻¹ = id_G, et de même pour l'autre composition.",
+            "chapter": 2
+        },
+        {
+            "question": "Pour démontrer que deux ensembles A et B sont égaux, il faut et il suffit de montrer que:",
+            "options": [
+                "A ⊂ B",
+                "B ⊂ A",
+                "A ⊂ B et B ⊂ A",
+                "A ∩ B = ∅"
+            ],
+            "correct_answer": "A ⊂ B et B ⊂ A",
+            "explanation": "Deux ensembles A et B sont égaux si et seulement s'ils contiennent exactement les mêmes éléments. Cela équivaut à dire que A est inclus dans B et B est inclus dans A. Cette caractérisation est fondamentale en théorie des ensembles et est souvent utilisée pour démontrer l'égalité d'ensembles.",
+            "chapter": 1
+        },
+        {
+            "question": "La relation d'inclusion entre parties d'un ensemble est:",
+            "options": [
+                "Une relation d'équivalence",
+                "Une relation d'ordre total",
+                "Une relation d'ordre partiel",
+                "Ni l'une ni l'autre"
+            ],
+            "correct_answer": "Une relation d'ordre partiel",
+            "explanation": "La relation d'inclusion ⊂ sur l'ensemble des parties P(E) d'un ensemble E est une relation d'ordre car elle est réflexive, antisymétrique et transitive. Cependant, ce n'est pas un ordre total car il existe des parties non comparables : par exemple, si E = {1,2,3}, les parties {1,2} et {2,3} ne sont pas comparables par inclusion.",
+            "chapter": 2
+        },
+        {
+            "question": "La relation d'égalité dans un ensemble est:",
+            "options": [
+                "Une relation d'équivalence",
+                "Une relation d'ordre",
+                "Les deux à la fois",
+                "Ni l'une ni l'autre"
+            ],
+            "correct_answer": "Les deux à la fois",
+            "explanation": "La relation d'égalité sur un ensemble E est à la fois une relation d'équivalence (elle est réflexive, symétrique et transitive) et une relation d'ordre (elle est réflexive, antisymétrique et transitive). L'antisymétrie est vérifiée car si x = y et y = x, alors x = y (ce qui est toujours vrai).",
+            "chapter": 2
+        },
+        {
+            "question": "La classe d'équivalence d'un élément a pour une relation d'équivalence R est:",
+            "options": [
+                "{b ∈ E/a R b}",
+                "{a}",
+                "E",
+                "{b ∈ E/b R a}"
+            ],
+            "correct_answer": "{b ∈ E/a R b}",
+            "explanation": "Pour une relation d'équivalence R sur un ensemble E, la classe d'équivalence d'un élément a est l'ensemble de tous les éléments de E qui sont en relation avec a. Elle est notée [a]_R ou simplement [a] et définie par [a] = {b ∈ E | a R b}. Grâce à la symétrie de R, cela est équivalent à {b ∈ E | b R a}.",
+            "chapter": 2
+        },
+        {
+            "question": "Le raisonnement par disjonction des cas consiste à:",
+            "options": [
+                "Démontrer une proposition en considérant tous les cas possibles",
+                "Démontrer une proposition par l'absurde",
+                "Démontrer la contraposée d'une implication",
+                "Démontrer une implication directement"
+            ],
+            "correct_answer": "Démontrer une proposition en considérant tous les cas possibles",
+            "explanation": "Le raisonnement par disjonction des cas consiste à démontrer une proposition P en considérant plusieurs cas possibles qui couvrent toutes les situations, et en démontrant que P est vraie dans chacun de ces cas. Par exemple, pour démontrer une propriété sur les réels, on peut considérer séparément le cas x ≥ 0 et le cas x < 0.",
+            "chapter": 1
+        },
+        {
+            "question": "La formule (A ∪ B) × C est égale à:",
+            "options": [
+                "(A × C) ∪ (B × C)",
+                "(A × C) ∩ (B × C)",
+                "A × (B ∪ C)",
+                "(A ∩ B) × C"
+            ],
+            "correct_answer": "(A × C) ∪ (B × C)",
+            "explanation": "Le produit cartésien est distributif par rapport à l'union. Donc, (A ∪ B) × C = (A × C) ∪ (B × C). Cette propriété peut être vérifiée en considérant qu'un élément (x,y) appartient à (A ∪ B) × C si et seulement si x ∈ A ∪ B et y ∈ C, ce qui équivaut à (x ∈ A et y ∈ C) ou (x ∈ B et y ∈ C), c'est-à-dire (x,y) ∈ (A × C) ∪ (B × C).",
+            "chapter": 1
+        },
+        {
+            "question": "Si A et B sont deux ensembles finis disjoints, alors:",
+            "options": [
+                "card(A ∪ B) = card(A) + card(B)",
+                "card(A ∪ B) = card(A) × card(B)",
+                "card(A ∩ B) = card(A) + card(B)",
+                "card(A × B) = card(A) + card(B)"
+            ],
+            "correct_answer": "card(A ∪ B) = card(A) + card(B)",
+            "explanation": "Si A et B sont disjoints (A ∩ B = ∅), alors le cardinal de leur union est la somme de leurs cardinaux : card(A ∪ B) = card(A) + card(B). C'est une propriété fondamentale des ensembles finis. Pour les ensembles non disjoints, on aurait card(A ∪ B) = card(A) + card(B) - card(A ∩ B).",
+            "chapter": 1
+        },
+        {
+            "question": "La proposition \"∃x ∈ R, x² = -1\" est:",
+            "options": [
+                "Vraie dans R",
+                "Fausses dans R et dans C",
+                "Fausses dans R, vraie dans C",
+                "Vraie dans R, fausse dans C"
+            ],
+            "correct_answer": "Fausses dans R, vraie dans C",
+            "explanation": "Dans R, le carré de tout nombre réel est positif ou nul, donc il n'existe aucun x réel tel que x² = -1. La proposition est donc fausse dans R. En revanche, dans C, il existe deux solutions : x = i et x = -i, car i² = -1 et (-i)² = -1. Donc la proposition est vraie dans C.",
+            "chapter": 1
+        },
+        {
+            "question": "L'ensemble quotient E/R pour une relation d'équivalence R est:",
+            "options": [
+                "L'ensemble des classes d'équivalence",
+                "L'ensemble E",
+                "L'ensemble R",
+                "L'ensemble des éléments de E"
+            ],
+            "correct_answer": "L'ensemble des classes d'équivalence",
+            "explanation": "Pour une relation d'équivalence R sur un ensemble E, l'ensemble quotient E/R est l'ensemble de toutes les classes d'équivalence modulo R. Chaque classe d'équivalence est un sous-ensemble de E, et ces classes forment une partition de E. L'ensemble quotient capture la structure de E modulo la relation d'équivalence R.",
+            "chapter": 2
+        },
+        {
+            "question": "Si f: E → F est injective, alors pour tout y ∈ F:",
+            "options": [
+                "Il existe un unique x ∈ E tel que f(x) = y",
+                "Il existe au plus un x ∈ E tel que f(x) = y",
+                "Il existe au moins un x ∈ E tel que f(x) = y",
+                "Il n'existe aucun x ∈ E tel que f(x) = y"
+            ],
+            "correct_answer": "Il existe au plus un x ∈ E tel que f(x) = y",
+            "explanation": "Si f est injective, cela signifie que deux éléments distincts de E ont des images distinctes. Donc, pour un y donné dans F, il ne peut pas y avoir deux éléments x1 et x2 distincts dans E tels que f(x1) = f(x2) = y. Il peut y avoir zéro ou un élément x tel que f(x) = y, mais pas plus d'un. L'existence d'un antécédent n'est garantie que si f est surjective.",
+            "chapter": 2
+        },
+        {
+            "question": "Si g∘f est injective, alors:",
+            "options": [
+                "f est injective",
+                "g est injective",
+                "f et g sont injectives",
+                "Ni f ni g n'est nécessairement injective"
+            ],
+            "correct_answer": "f est injective",
+            "explanation": "Si g∘f est injective, alors f est nécessairement injective. Pour le démontrer, supposons f(x) = f(x'). Alors g(f(x)) = g(f(x')), c'est-à-dire (g∘f)(x) = (g∘f)(x'). Comme g∘f est injective, on a x = x'. Donc f est injective. En revanche, g n'est pas nécessairement injective : elle doit seulement être injective sur l'image de f.",
+            "chapter": 2
+        },
+        {
+            "question": "Si g∘f est surjective, alors:",
+            "options": [
+                "f est surjective",
+                "g est surjective",
+                "f et g sont surjectives",
+                "Ni f ni g n'est nécessairement surjective"
+            ],
+            "correct_answer": "g est surjective",
+            "explanation": "Si g∘f est surjective, alors g est nécessairement surjective. En effet, pour tout z dans l'ensemble d'arrivée de g, comme g∘f est surjective, il existe x tel que (g∘f)(x) = z, c'est-à-dire g(f(x)) = z. En posant y = f(x), on a g(y) = z, ce qui montre que g est surjective. En revanche, f n'est pas nécessairement surjective.",
+            "chapter": 2
+        },
+        {
+            "question": "La relation ≤ sur R est:",
+            "options": [
+                "Une relation d'équivalence",
+                "Une relation d'ordre total",
+                "Une relation d'ordre partiel",
+                "Ni l'une ni l'autre"
+            ],
+            "correct_answer": "Une relation d'ordre total",
+            "explanation": "La relation ≤ sur R est une relation d'ordre car elle est réflexive (x ≤ x), antisymétrique (si x ≤ y et y ≤ x alors x = y), et transitive (si x ≤ y et y ≤ z alors x ≤ z). De plus, c'est un ordre total car pour tous x,y réels, on a soit x ≤ y, soit y ≤ x (les éléments sont toujours comparables).",
+            "chapter": 2
+        },
+        {
+            "question": "La relation ⊂ sur P(E) est:",
+            "options": [
+                "Une relation d'équivalence",
+                "Une relation d'ordre total",
+                "Une relation d'ordre partiel",
+                "Ni l'une ni l'autre"
+            ],
+            "correct_answer": "Une relation d'ordre partiel",
+            "explanation": "La relation d'inclusion ⊂ sur l'ensemble des parties P(E) d'un ensemble E est une relation d'ordre car elle est réflexive (A ⊂ A), antisymétrique (si A ⊂ B et B ⊂ A alors A = B), et transitive (si A ⊂ B et B ⊂ C alors A ⊂ C). Cependant, ce n'est pas un ordre total car il existe des parties non comparables : par exemple, si E = {1,2,3}, les parties {1,2} et {2,3} ne sont pas comparables par inclusion.",
+            "chapter": 2
+        },
+        {
+            "question": "Pour démontrer que \"∀x ∈ E, P(x)\" est fausse, il suffit de:",
+            "options": [
+                "Démontrer que \"∃x ∈ E, ¬P(x)\"",
+                "Démontrer que \"∀x ∈ E, ¬P(x)\"",
+                "Démontrer que \"∃!x ∈ E, P(x)\"",
+                "Démontrer que \"∃x ∈ E, P(x)\""
+            ],
+            "correct_answer": "Démontrer que \"∃x ∈ E, ¬P(x)\"",
+            "explanation": "Pour réfuter une proposition universelle \"∀x ∈ E, P(x)\", il suffit de trouver un contre-exemple, c'est-à-dire un élément x de E pour lequel P(x) est faux. Cela revient à démontrer que \"∃x ∈ E, ¬P(x)\" est vraie. Cette méthode est très utilisée en mathématiques pour montrer qu'une propriété n'est pas toujours vraie.",
+            "chapter": 1
+        },
+        {
+            "question": "La négation de \"P ou Q\" est:",
+            "options": [
+                "¬P ou ¬Q",
+                "¬P et ¬Q",
+                "P et Q",
+                "¬(P et Q)"
+            ],
+            "correct_answer": "¬P et ¬Q",
+            "explanation": "D'après les lois de De Morgan, la négation d'une disjonction est équivalente à la conjonction des négations : ¬(P ∨ Q) ⇔ ¬P ∧ ¬Q. Intuitivement, dire que \"P ou Q\" est faux signifie que ni P ni Q n'est vrai, donc P est faux et Q est faux.",
+            "chapter": 1
+        },
+        {
+            "question": "La négation de \"P et Q\" est:",
+            "options": [
+                "¬P ou ¬Q",
+                "¬P et ¬Q",
+                "P ou Q",
+                "¬(P ou Q)"
+            ],
+            "correct_answer": "¬P ou ¬Q",
+            "explanation": "D'après les lois de De Morgan, la négation d'une conjonction est équivalente à la disjonction des négations : ¬(P ∧ Q) ⇔ ¬P ∨ ¬Q. Intuitivement, dire que \"P et Q\" est faux signifie qu'au moins l'une des deux propositions est fausse, donc P est faux ou Q est faux.",
+            "chapter": 1
+        },
+        {
+            "question": "Si A et B sont deux parties de E, alors:",
+            "options": [
+                "A\\B = A ∩ {B",
+                "A\\B = A ∪ {B",
+                "A\\B = {A ∩ B",
+                "A\\B = {A ∪ {B"
+            ],
+            "correct_answer": "A\\B = A ∩ {B",
+            "explanation": "La différence de deux ensembles A et B, notée A\\B, est l'ensemble des éléments qui appartiennent à A mais pas à B. Elle peut s'exprimer comme l'intersection de A avec le complémentaire de B : A\\B = A ∩ {EB. Cette égalité est une définition fondamentale en théorie des ensembles.",
+            "chapter": 1
+        },
+        {
+            "question": "La démonstration par contre-exemple sert à:",
+            "options": [
+                "Prouver une assertion universelle",
+                "Réfuter une assertion universelle",
+                "Prouver une assertion existentielle",
+                "Réfuter une assertion existentielle"
+            ],
+            "correct_answer": "Réfuter une assertion universelle",
+            "explanation": "La démonstration par contre-exemple sert à réfuter une assertion universelle de la forme \"∀x ∈ E, P(x)\". Il suffit de trouver un seul élément x₀ ∈ E pour lequel P(x₀) est faux pour montrer que l'assertion universelle est fausse. C'est une méthode très efficace pour démontrer qu'une propriété n'est pas toujours vraie.",
+            "chapter": 1
+        },
+        {
+            "question": "La proposition \"∀x ∈ Z, x ≥ 0 ou x ≤ 0\" est:",
+            "options": [
+                "Vraie",
+                "Fausses",
+                "Ni vraie ni fausse",
+                "Indécidable"
+            ],
+            "correct_answer": "Vraie",
+            "explanation": "Pour tout entier relatif x, on a soit x ≥ 0 (x est positif ou nul), soit x ≤ 0 (x est négatif ou nul). En fait, cette proposition est vraie pour tous les nombres réels, pas seulement pour les entiers. Notez que 0 satisfait les deux conditions simultanément.",
+            "chapter": 1
+        },
+        {
+            "question": "La proposition \"(∀x ∈ R, x ≥ 0) ou (∀x ∈ R, x ≤ 0)\" est:",
+            "options": [
+                "Vraie",
+                "Fausses",
+                "Ni vraie ni fausse",
+                "Indécidable"
+            ],
+            "correct_answer": "Fausses",
+            "explanation": "Cette proposition est fausse car ni \"∀x ∈ R, x ≥ 0\" (tous les réels sont positifs ou nuls) ni \"∀x ∈ R, x ≤ 0\" (tous les réels sont négatifs ou nuls) n'est vraie. En effet, il existe des réels positifs (comme 1) et des réels négatifs (comme -1). Cette question illustre qu'on ne peut pas distribuer le quantificateur universel sur la disjonction : ∀x, (P(x) ou Q(x)) n'implique pas (∀x, P(x)) ou (∀x, Q(x)).",
+            "chapter": 1
+        },
+        {
+            "question": "Si A, B et C sont trois parties d'un ensemble E, alors A ∩ (B ∪ C) est égal à:",
+            "options": [
+                "(A ∩ B) ∪ (A ∩ C)",
+                "(A ∪ B) ∩ (A ∪ C)",
+                "(A ∩ B) ∩ (A ∩ C)",
+                "(A ∪ B) ∪ (A ∪ C)"
+            ],
+            "correct_answer": "(A ∩ B) ∪ (A ∩ C)",
+            "explanation": "L'intersection est distributive par rapport à l'union. Donc, A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C). Cette propriété peut être vérifiée en considérant qu'un élément x appartient à A ∩ (B ∪ C) si et seulement si x ∈ A et (x ∈ B ou x ∈ C), ce qui équivaut à (x ∈ A et x ∈ B) ou (x ∈ A et x ∈ C), c'est-à-dire x ∈ (A ∩ B) ∪ (A ∩ C).",
+            "chapter": 1
+        },
+        {
+            "question": "Si A, B et C sont trois parties d'un ensemble E, alors A ∪ (B ∩ C) est égal à:",
+            "options": [
+                "(A ∪ B) ∩ (A ∪ C)",
+                "(A ∩ B) ∪ (A ∩ C)",
+                "(A ∪ B) ∪ (A ∪ C)",
+                "(A ∩ B) ∩ (A ∩ C)"
+            ],
+            "correct_answer": "(A ∪ B) ∩ (A ∪ C)",
+            "explanation": "L'union est distributive par rapport à l'intersection. Donc, A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C). Cette propriété peut être vérifiée en considérant qu'un élément x appartient à A ∪ (B ∩ C) si et seulement si x ∈ A ou (x ∈ B et x ∈ C), ce qui équivaut à (x ∈ A ou x ∈ B) et (x ∈ A ou x ∈ C), c'est-à-dire x ∈ (A ∪ B) ∩ (A ∪ C).",
+            "chapter": 1
+        },
+        {
+            "question": "La relation définie sur R² par \"(x,y) R (x',y') ⇔ x ≤ x' et y ≤ y'\" est:",
+            "options": [
+                "Une relation d'équivalence",
+                "Une relation d'ordre total",
+                "Une relation d'ordre partiel",
+                "Ni l'une ni l'autre"
+            ],
+            "correct_answer": "Une relation d'ordre partiel",
+            "explanation": "Cette relation est réflexive (x ≤ x et y ≤ y), antisymétrique (si x ≤ x', y ≤ y', x' ≤ x et y' ≤ y alors x = x' et y = y'), et transitive (si x ≤ x', y ≤ y', x' ≤ x\" et y' ≤ y\" alors x ≤ x\" et y ≤ y\"). Donc c'est une relation d'ordre. Cependant, ce n'est pas un ordre total car il existe des éléments non comparables : par exemple, (1,2) et (2,1) ne sont pas comparables car 1 ≤ 2 mais 2 ≰ 1, et 2 ≤ 1 est faux mais 1 ≤ 2 est vrai.",
+            "chapter": 2
+        },
+        {
+            "question": "La décomposition en éléments simples de F(X) = 1/(X²-1) sur R est:",
+            "options": [
+                "1/(X-1) - 1/(X+1)",
+                "1/2(X-1) - 1/2(X+1)",
+                "1/(X-1) + 1/(X+1)",
+                "1/2(X-1) + 1/2(X+1)"
+            ],
+            "correct_answer": "1/2(X-1) - 1/2(X+1)",
+            "explanation": "Pour décomposer F(X) = 1/(X²-1) en éléments simples, on commence par factoriser le dénominateur : X²-1 = (X-1)(X+1). On cherche donc A et B tels que 1/((X-1)(X+1)) = A/(X-1) + B/(X+1). En multipliant par (X-1)(X+1), on obtient 1 = A(X+1) + B(X-1). En posant X = 1, on trouve 1 = 2A, donc A = 1/2. En posant X = -1, on trouve 1 = -2B, donc B = -1/2. Ainsi, F(X) = 1/2(X-1) - 1/2(X+1).",
+            "chapter": 2
+        },
+        {
+            "question": "Un prédicat est:",
+            "options": [
+                "Une proposition vraie",
+                "Une proposition fausse",
+                "Un énoncé dépendant de variables dont on ne peut pas dire s'il est vrai ou faux sans préciser les variables",
+                "Un axiome"
+            ],
+            "correct_answer": "Un énoncé dépendant de variables dont on ne peut pas dire s'il est vrai ou faux sans préciser les variables",
+            "explanation": "Un prédicat est un énoncé contenant des variables, dont la valeur de vérité dépend des valeurs attribuées à ces variables. Par exemple, \"x > 3\" est un prédicat car on ne peut pas dire s'il est vrai ou faux sans connaître la valeur de x. En revanche, une proposition est un énoncé qui est soit vrai soit faux, sans ambiguïté.",
+            "chapter": 1
+        },
+        {
+            "question": "Les classes d'équivalence pour une relation d'équivalence forment:",
+            "options": [
+                "Une partition de l'ensemble",
+                "Un recouvrement de l'ensemble",
+                "Un sous-ensemble de l'ensemble",
+                "L'ensemble des parties de l'ensemble"
+            ],
+            "correct_answer": "Une partition de l'ensemble",
+            "explanation": "Pour une relation d'équivalence R sur un ensemble E, les classes d'équivalence forment une partition de E, c'est-à-dire qu'elles sont non vides, deux à deux disjointes (si deux classes ont un élément commun, elles sont égales), et leur union est égale à E. Cette propriété est fondamentale et établit un lien entre relations d'équivalence et partitions d'un ensemble.",
+            "chapter": 2
+        },
+        {
+            "question": "La relation définie sur N par \"aRb ⇔ a divise b\" est:",
+            "options": [
+                "Une relation d'équivalence",
+                "Une relation d'ordre total",
+                "Une relation d'ordre partiel",
+                "Ni l'une ni l'autre"
+            ],
+            "correct_answer": "Une relation d'ordre partiel",
+            "explanation": "La relation de divisibilité sur N est réflexive (a divise a), antisymétrique (si a divise b et b divise a alors a = b), et transitive (si a divise b et b divise c alors a divise c). Donc c'est une relation d'ordre. Cependant, ce n'est pas un ordre total car il existe des éléments non comparables : par exemple, 2 et 3 ne sont pas comparables car 2 ne divise pas 3 et 3 ne divise pas 2.",
+            "chapter": 2
+        },
+        {
+            "question": "Si f: E → F est une application bijective, alors:",
+            "options": [
+                "f⁻¹ est définie uniquement sur Im(f)",
+                "f⁻¹ est définie sur F et est bijective",
+                "f⁻¹ est définie uniquement sur une partie de F",
+                "f⁻¹ n'existe pas toujours"
+            ],
+            "correct_answer": "f⁻¹ est définie sur F et est bijective",
+            "explanation": "Si f: E → F est bijective, elle est à la fois injective et surjective, ce qui signifie que pour tout y dans F, il existe un unique x dans E tel que f(x) = y. Cela permet de définir l'application réciproque f⁻¹: F → E qui associe à chaque y dans F l'unique x tel que f(x) = y. Cette application f⁻¹ est aussi bijective et vérifie f⁻¹∘f = id_E et f∘f⁻¹ = id_F.",
+            "chapter": 2
+        },
+        {
+            "question": "Le nombre de parties d'un ensemble E à n éléments est:",
+            "options": [
+                "n",
+                "2n",
+                "n!",
+                "2^n"
+            ],
+            "correct_answer": "2^n",
+            "explanation": "Le nombre de parties d'un ensemble à n éléments est 2^n. On peut le démontrer par récurrence ou en remarquant que pour chaque élément, on a deux choix : soit l'élément est dans la partie, soit il n'y est pas. Comme il y a n éléments et 2 choix pour chacun, le nombre total de parties est 2^n.",
+            "chapter": 1
+        },
+        {
+            "question": "La proposition \"(P ⇒ Q) ⇔ (¬Q ⇒ ¬P)\" est:",
+            "options": [
+                "Toujours vraie",
+                "Toujours fausse",
+                "Vraie uniquement quand P est vraie",
+                "Vraie uniquement quand Q est vraie"
+            ],
+            "correct_answer": "Toujours vraie",
+            "explanation": "Cette proposition exprime que toute implication est logiquement équivalente à sa contraposée. C'est une tautologie, c'est-à-dire une proposition toujours vraie, indépendamment des valeurs de vérité de P et Q. On peut le vérifier en construisant la table de vérité ou en utilisant les équivalences logiques : P ⇒ Q est équivalent à ¬P ∨ Q, et ¬Q ⇒ ¬P est équivalent à ¬(¬Q) ∨ ¬P, c'est-à-dire Q ∨ ¬P, qui est la même chose.",
+            "chapter": 1
+        },
+        {
+            "question": "La négation de \"∀x ∈ E, ∃y ∈ F, P(x,y)\" est:",
+            "options": [
+                "∃x ∈ E, ∀y ∈ F, ¬P(x,y)",
+                "∀x ∈ E, ∃y ∈ F, ¬P(x,y)",
+                "∃x ∈ E, ∃y ∈ F, ¬P(x,y)",
+                "∀x ∈ E, ∀y ∈ F, ¬P(x,y)"
+            ],
+            "correct_answer": "∃x ∈ E, ∀y ∈ F, ¬P(x,y)",
+            "explanation": "Pour nier une proposition avec des quantificateurs imbriqués, on inverse chaque quantificateur (∀ devient ∃ et vice versa) et on nie la proposition finale. Donc, ¬(∀x ∈ E, ∃y ∈ F, P(x,y)) équivaut à ∃x ∈ E, ¬(∃y ∈ F, P(x,y)), ce qui équivaut à ∃x ∈ E, ∀y ∈ F, ¬P(x,y). Intuitivement, nier \"pour tout x il existe y tel que P(x,y)\" revient à dire \"il existe un x pour lequel aucun y ne satisfait P(x,y)\".",
+            "chapter": 1
+        }
+    ]
+}
